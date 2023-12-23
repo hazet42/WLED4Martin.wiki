@@ -1,0 +1,10 @@
+# Wiring Controller and Everything.
+## Setup
+
+## Kabelquerschnitte
+Relevant bezüglich Spannungsabfall (Länge des Kabels) und thermischer Entwicklung (Querschnitt). Berechnungstools:
+* [WLED-Calculator](https://wled-calculator.github.io): berechnet auf Basis Chip und Zahl LEDs und Kabellänge
+* [Isolicht](https://www.isolicht.com/led-kabellaenge-querschnitt): Nachschlagetabellen zu Kabelquerschnitt und -länge
+
+## Wiring an WS2815
+Der WS2815 hat eine redundante Datenleitung. Gemäß der [Information hier](https://wled.discourse.group/t/wiring-of-ws2815-question/5626/3) wird die redundante Datenleitung an der ersten LED auf GND gelegt, alle weiteren LEDs werden über DI-DO und BI-BO verbunden. Vom Controller zum LED Stripe wird also auch nur eine Datenleitung benötigt.
