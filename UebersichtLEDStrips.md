@@ -1,0 +1,31 @@
+## Energiebedarf, Kabelquerschnitte
+Voraussetzung: 
+* Einspeisung alle 4m. 
+* 5V Spannungslage ist keine Option, bleiben 12V oder 24V
+* Zuleitungslängen bis zu 8m
+
+
+### Notwendige Kabelquerschnitte gegen zu hohen Spannungsabfall 
+Die Kabelquerschnitte sind abhängig von der Kabellänge. Die meisten Seiten sprechen von einem max. Spannungsabfall von 4-5%.
+
+| Spannungslage | IC-Variante | LEDs / m | Leistung | Kabelquerschnitt | LED Strip Variante |
+| -------- | -------- | -------- | -------- | -------- | -------- |
+| 12 V | WS2815| 60 LEDs / m | [0,3W / LED](https://www.123-led.de/products/ws2815-12v-led-stripe-mit-doppelter-datenleitung?variant=42887358644470) = 72W / 4m | [4mm<sup>2</sup> (AWG11)](https://wled-calculator.github.io) | z.B. WS2815 12V RGB 60 LEDs/m (s.u.) |
+| 12 V | WS2815| 30 LEDs / m | [0,3W / LED](https://www.123-led.de/products/ws2815-12v-led-stripe-mit-doppelter-datenleitung?variant=42887358644470) = 36W / 4m | [2,5mm<sup>2</sup> (AWG13)](https://wled-calculator.github.io) | z.B. WS2815 12V RGB 30 LEDs/m(s.u.) |
+
+
+### Notwendige Kabelquerschnitte gegen thermische Belastung
+Für die Absicherung der thermischen Belastung sehen wir separate Schmelzsicherungen vor, z.B. bei 2,5 mm<sup>2</sup> Kabeln 3A.
+
+
+
+
+## LED Strips (Auswahl)
+
+| Type | Tech Data | Source | Kosten | Bewertung | Stromaufnahme |
+| -------- | -------- | -------- | ------- | ------- | ----- |
+| WS2811 COB 24V     | 24V, RGB, WS2811     | [123-LED](https://www.123-led.de/products/ws2811-cob-24v?_pos=3&_sid=891c1497f&_ss=r)     | | | Stromaufnahme |
+| WS2815 12V RGB 60 LEDs/m je 3 LED adressierbar | 12V, RGB, WS2815, 60 LEDs/m | [123-LED](https://www.123-led.de/products/ws2815-12v-led-stripe-mit-doppelter-datenleitung) | | | 72W / 4m |
+| WS2815 12V RGB 60 LEDs/m einzeln adressierbar | 12V, RGB, WS2815, 60 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-aktualisiert-individuell-adressierbare-RGB-Dual-Signal-LED/dp/B07LG5ZT9C/) | 10,40 / m | Datenmenge kritisch?, [Leistung zu hoch](https://www.isolicht.com/led-kabellaenge-querschnitt) | 72W / 4m |
+| WS2815 12V RGB 30 LEDs/m einzeln adressierbar | 12V, RGB, WS2815, 30 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-aktualisiert-individuell-adressierbare-RGB-Dual-Signal-LED/dp/B07LG5ZZX4/) | 6,40 / m | Datenmenge kritisch?, [Leistung ok](https://www.isolicht.com/led-kabellaenge-querschnitt) | 36W / 4m |
+| WS2811 24V RGB 60 LEDs/m je 6 LED adressierbar | 24V, RGB, WS2811, 60 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-adressierbare-Traumfarbe-wasserdicht-Spannungsabfall/dp/B07X42467V/) | 5,09 / m | nur 10cm Sekt., [Leistung ok](https://www.isolicht.com/led-kabellaenge-querschnitt) | 72W / 4m |
