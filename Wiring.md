@@ -1,5 +1,8 @@
 # Wiring Controller and Everything.
 ## Setup
+General wiring information (from [WLED-Project](https://kno.wled.ge/basics/compatible-controllers/):
+![Wiring Diagram from WLED project](https://kno.wled.ge/assets/images/content/pic11.jpg)
+
 
 ## Kabelquerschnitte
 Relevant bezüglich Spannungsabfall (Länge des Kabels) und thermischer Entwicklung (Querschnitt). Berechnungstools:
