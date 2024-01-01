@@ -2,7 +2,13 @@
 ## Setup
 
 General wiring information (from [WLED-Project](https://kno.wled.ge/basics/compatible-controllers/):
+
 ![Wiring Diagram from WLED project](https://kno.wled.ge/assets/images/content/pic11.jpg)
+
+
+More Detailed (also from [WLED-Project](https://kno.wled.ge/basics/getting-started/#quick-start-guide)
+
+![Wiring Diagram](https://github.com/Aircoookie/WLED-Docs/assets/59397047/ae32d2c0-ec2d-450d-90e8-4258c349ca3f)
 
 
 ### ESP32
