@@ -1,3 +1,9 @@
+# Hardware Setup
+
+1. Connect DC-DC Converter, ESP32 and Logic-Level Converter
+2. Adjust DC-DC output voltage to 5V 
+
+
 # Compile and Download Code to ESP32
 
 See [Kno.wled.ge Site](https://kno.wled.ge/advanced/compiling-wled/) for instructions. 
