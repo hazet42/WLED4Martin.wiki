@@ -1,3 +1,7 @@
+# WLED Doku
+Siehe [Original Doku WLED-Projekt](https://kno.wled.ge/)
+
+
 # Gesamtkonzept
 * LED Strips mit WS2812B Chip (5V) oder besser Ws2815 (12V - weniger häufige Stromeinspeisung als 5V, höhere Ausfallsicherheit).
     - Übersicht der Chips [hier](https://www.zedfy.shop/unterschied-adressierbarer-leds-wie-ws2812b-sk6812-neopixel-und-mehr).
