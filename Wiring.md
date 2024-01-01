@@ -5,11 +5,11 @@ General wiring information (from [WLED-Project](https://kno.wled.ge/basics/compa
 ![Wiring Diagram from WLED project](https://kno.wled.ge/assets/images/content/pic11.jpg)
 
 
-## Level Shifter
+### Level Shifter
 
 Used Level Shifter is a [TXS0108E](https://www.az-delivery.de/products/logiklevel-wandler-3-3v-5v).
 * [Datasheet](https://cdn.shopify.com/s/files/1/1509/1638/files/TXS0108_Logiklevel_Converter_Datenblatt_AZ-Delivery_Vertriebs_GmbH.pdf?v=1608239085)
-* Connection: 
+* Connection: ![Wiring Level Shifter](images/Level-Shifter.jpg)
 
 ## Kabelquerschnitte
 Relevant bezüglich Spannungsabfall (Länge des Kabels) und thermischer Entwicklung (Querschnitt). Berechnungstools:
