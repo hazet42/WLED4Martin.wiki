@@ -5,6 +5,7 @@ For the "Welcome Mode" - when the system is switched on, a new function reflecti
 To add a new function, the WLED Knowledge-Base has an explanation [here](https://kno.wled.ge/advanced/custom-features/). Unfortunately at the time of writing this was no longer up to date. The new function can be implemented in the following steps (assuming our new function is called "welcome":
 
 1. Add your own routine in FX.cpp starting with: uint16_t mode_custom. As it is a 1D function it is added to FX.cpp before the instruction "#ifndef WLED_DISABLE_2D". Our function is roughly at line 7260 in the FX.cpp file:
+
 `uint16_t mode_welcome(void)`
 
 2. 
