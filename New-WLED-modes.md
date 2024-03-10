@@ -8,4 +8,9 @@ To add a new function, the WLED Knowledge-Base has an explanation [here](https:/
 
 `uint16_t mode_welcome(void)`
 
-2. 
+2. Add to total number of effects in FX.h line 318: `#define MODE_COUNT`. Our effect is number 187.
+
+3. Further down the file FX.cpp (roughly line 7890) the effect is added to the list: `addEffect(FX_MODE_WELCOME, &mode_welcome, _data_FX_MODE_WELCOME);`. The addEffect function has the following structure: `void WS2812FX::addEffect(uint8_t id, mode_ptr mode_fn, const char *mode_name)`
+
+4. Compile and Upload.
+
