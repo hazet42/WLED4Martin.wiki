@@ -46,7 +46,10 @@ Für die Absicherung der thermischen Belastung sehen wir separate Schmelzsicheru
 
 
 
-
+### Netzteile
+* [200 W Netzteil (Reichelt)](https://www.reichelt.de/led-netzteil-199-2-w-24-v-dc-8-3-a-t-v-geprueft-ip67-glp-gpv-200-24-p247129.html?&trstct=pos_11&nbc=1), ca. 60 Eur.
+* [250 W Trafo (Reichelt)](https://www.reichelt.de/led-trafo-250-w-24-v-10-4-a-slt250-24vlg-e-p349647.html?&trstct=pol_9&nbc=1), ca. 63 Eur
+* [MW HLG-320H-24B LED-Trafo, 320 W, 24 V DC](https://www.reichelt.de/led-trafo-320-w-24-v-dc-1330-ma-mw-hlg-320h-24b-p124077.html?&trstct=pol_0&nbc=1), ca. 85 Eur.
 
 
 
