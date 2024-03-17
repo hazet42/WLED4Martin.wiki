@@ -33,6 +33,8 @@ Für die Absicherung der thermischen Belastung sehen wir separate Schmelzsicheru
 
 https://www.ledkia.com/de/kaufen-tiras-led-24v-dc/75820-der-led-streifen-rgbw-24v-60ledm-5m-ip20.html?utm_source=google&utm_medium=pmax&utm_campaign=DE_Técnico_Tiras_GoogleCSS_Max_Valor&gad_source=1&gclid=EAIaIQobChMIjIDs38z7hAMVRYODBx3ymAoHEAQYASABEgL3UfD_BwE
 
+https://www.amazon.de/-/en/BTF-LIGHTING-Flexible-Waterproof-Decoration-Controller/dp/B0BN7DG2Q8/ref=sr_1_6?crid=JIUX71BJVEME&dib=eyJ2IjoiMSJ9.F-qZp7wL-zI7gG2tV7ZROWzBi_YSGDq44_9VC8NqyIJ36qrpIcivQRkPdPA--ysoT0VFD3dPTebXmu33jRrUK0rjv7Y1nEXf_fJfnZOmN18dQ9y-2sGIawQNtdUlX-hFzTjyfpgt4_ycQu6syoLTjIlRgRXZnTHyred6zZj7vQcyATF5mi2f0GR6Ij647sjvPRHCa5kxNcf7qj8wHYkF36Bm4DpnzoePim9M43PofzxWItSm_6voLyH44nqT-MIu89nPeaKheEqkpMUMGvBsLphYh84Y_EO7FQgUour638s.ukurtY8tU_UrhmojgKPkIjxUSARGPnaqNhZGjR5bBo8&dib_tag=se&keywords=Btf+lightning+24v&qid=1710689228&s=lighting&sprefix=btf+lightning+24v%2Clighting%2C232&sr=1-6
 
+https://www.amazon.de/Flexible-Density-630LEDs-Uniform-Included/dp/B0CD7Q4GW3/ref=sr_1_25_sspa?crid=2XV4BG2VR3VBZ&dib=eyJ2IjoiMSJ9.llnz5PqTt2hDVqtEp8w3myU_4mh4xayfCAfwVYZ7rwlOMlsctR8vNvvv-LqZRyevdW0wYLbb3RrUvsrBaMn6MZ2kpquIK_6uHIrlqJK40P8.I1TOc2LWWHN9fiklfZLTWTEIJMa6DndZ85haZcadMGo&dib_tag=se&keywords=24v%2Bws2811&qid=1710689481&s=lighting&sprefix=btf24v%2Bws2811%2Clighting%2C1509&sr=1-25-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGZfbmV4dA&th=1
 
 
