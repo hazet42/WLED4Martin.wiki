@@ -29,3 +29,7 @@ Für die Absicherung der thermischen Belastung sehen wir separate Schmelzsicheru
 | WS2815 12V RGB 60 LEDs/m einzeln adressierbar | 12V, RGB, WS2815, 60 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-aktualisiert-individuell-adressierbare-RGB-Dual-Signal-LED/dp/B07LG5ZT9C/) | 10,40 / m | Datenmenge kritisch?, [Leistung zu hoch](https://www.isolicht.com/led-kabellaenge-querschnitt) | 72W / 4m |
 | WS2815 12V RGB 30 LEDs/m einzeln adressierbar | 12V, RGB, WS2815, 30 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-aktualisiert-individuell-adressierbare-RGB-Dual-Signal-LED/dp/B07LG5ZZX4/) | 6,40 / m | Datenmenge kritisch?, [Leistung ok](https://www.isolicht.com/led-kabellaenge-querschnitt) | 36W / 4m |
 | WS2811 24V RGB 60 LEDs/m je 6 LED adressierbar | 24V, RGB, WS2811, 60 LEDs/m | [Amazon](https://www.amazon.de/BTF-LIGHTING-adressierbare-Traumfarbe-wasserdicht-Spannungsabfall/dp/B07X42467V/) | 5,09 / m | nur 10cm Sekt., [Leistung ok](https://www.isolicht.com/led-kabellaenge-querschnitt) | 72W / 4m |
+| WS2811 24V RGB 720 LEDs/m je 5cm adressierbar | 24V, RGB, WS2811, 720 LEDs/m | [BTF Lighting (China)](https://www.btf-lighting.com/products/fcob-rgb-ic-light-strip-ws2811-addressable-720-leds-dream-full-color-12mm-24v-high-density-flexible-fob-cob-ra90?variant=44877537116386) | 7 Eur / m | nur 5cm Sekt., [Leistung ok](https://www.isolicht.com/led-kabellaenge-querschnitt) | 84W / 4m |
+
+
+
