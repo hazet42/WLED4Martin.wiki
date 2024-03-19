@@ -62,7 +62,7 @@ Die Beschaltung des Receivermoduls (RS485 auf TTL) ist wie folgt:
 
 Wiring:
 
-
+![Wiring Scetch MAX485 Boards](https://github.com/hazet42/WLED4Martin/blob/3358079f7b2d60f2d15c59e85d12bb8270fa6242/images/Wiring_MAX485.png)
 
 
 Testaufbau:
