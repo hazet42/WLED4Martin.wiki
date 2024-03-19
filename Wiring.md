@@ -59,6 +59,12 @@ Die Beschaltung des Receivermoduls (RS485 auf TTL) ist wie folgt:
 | B | Inverting Receiver Input and Inverting Driver Output | Pol 2 für Datenübertragung lange Strecke | 
 | RO | Receiver Output: If A > B by 200mV, RO will be high; If A < B by 200mV, RO will be low. | Output Data an LED | 
 
+
+Wiring:
+
+
+
+
 Testaufbau:
 
 ![Testaufbau auf Breadboard](https://github.com/hazet42/WLED4Martin/blob/950bf4f98f3b03220a4872c3797fb78a5dbc3d82/images/MAX485-Testaufbau.png)
