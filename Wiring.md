@@ -47,6 +47,8 @@ Die Beschaltung des Treiber- / Sendermoduls (TTL auf RS485) ist wie folgt:
 
 Testaufbau:
 
+![Testaufbau auf Breadboard](https://github.com/hazet42/WLED4Martin/blob/950bf4f98f3b03220a4872c3797fb78a5dbc3d82/images/MAX485-Testaufbau.png)
+
 
 Um Platz zu sparen kann die auf den Modulen verwendeten Klemmen aufgelötet werden. Die Beschaltung erfolgt dann rein über die Stiftleisten. 
 
