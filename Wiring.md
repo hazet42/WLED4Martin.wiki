@@ -38,7 +38,7 @@ Die Beschaltung des Treiber- / Sendermoduls (TTL auf RS485) ist wie folgt:
 | --- | -------- | ----------- |
 | VCC | Positive Supply 4.74V < Vcc < 5.25 V | 5V |
 | GND | Ground | GND |
-| DI  | Driver Input. A low on DI forces output Y low and output Z high. Similarly, a high on DI forces output Y high and output Z low. | Daten von ESP32 (nach Levelshifter) |
+| DI  | Driver Input. A low on DI forces output Y low and output Z high. Similarly, a high on DI forces output Y high and output Z low. | Daten von ESP32 (nach Levelshifter) Data Out |
 | DE  | Driver Output Enable. The driver outputs, Y and Z, are enabled by bringing DE high. They are high impedance when DE is low. If the driver outputs are enabled, the parts function as line drivers. While they are high impedance, they function as line receivers if –R—E– is low. | 5V |
 | RE | Receiver Output Enable. RO is enabled when –R—E– is low; RO is high impedance when –R—E– is high. | 5V |
 | A | Noninverting Receiver Input and Noninverting Driver Output | Pol 1 für Datenübertragung lange Strecke |
