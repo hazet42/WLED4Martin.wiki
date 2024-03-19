@@ -24,6 +24,34 @@ Used Level Shifter is a [TXS0108E](https://www.az-delivery.de/products/logikleve
 
 ![Wiring Level Shifter](https://github.com/hazet42/WLED4Martin/blob/ce2b215ba542548c4fd5ea46d93039bda0db3bd5/images/Level-Shifter.jpg)
 
+### RS485 Modul
+
+Um die Kommunikationen über sehr lange Busleitungen zu ermöglichen wird das TTL Signal auf RS485 Kommunikation umgesetzt. Durch differentielle Pegel ist ist eine gewisse Störsicherheit gegeben.
+
+Die Umsetzung erfolgt [über ein fertiges Modul](https://www.roboter-bausatz.de/p/max485-modul-rs-485-ttl-auf-rs485-modul?sPartner=8&gad_source=1&gclid=CjwKCAjw7-SvBhB6EiwAwYdCATe9A5sHaNtutTBIAF5_YSjdx96V0Rw9hacYp5N99uWhZIm-d9jWlRoCjfQQAvD_BwE) auf Basis des MAX485 Chipsatzes (Datenblatt [zum Beispiel hier](https://ecksteinimg.de/Datasheet/CP12006.zip)).
+
+Nahe am ESP32 sitzt das eine Modul, nahe an der LED das zweite. Die Module können je nach Beschaltung als Treiber (TTL auf RS485) oder als Receiver (RS485 auf TTL) verwendet werden. 
+
+Die Beschaltung des Treiber- / Sendermoduls (TTL auf RS485) ist wie folgt:
+
+| Pin | Funktion | Beschaltung |
+| --- | -------- | ----------- |
+| VCC | Positive Supply 4.74V < Vcc < 5.25 V | 5V |
+| GND | Ground | GND |
+| DI  | Driver Input. A low on DI forces output Y low and output Z high. Similarly, a high on DI forces output Y high and output Z low. | Daten von ESP32 (nach Levelshifter) |
+| DE  | Driver Output Enable. The driver outputs, Y and Z, are enabled by bringing DE high. They are high impedance when DE is low. If the driver outputs are enabled, the parts function as line drivers. While they are high impedance, they function as line receivers if –R—E– is low. | 5V |
+| RE | Receiver Output Enable. RO is enabled when –R—E– is low; RO is high impedance when –R—E– is high. | 5V |
+| A | Noninverting Receiver Input and Noninverting Driver Output | Pol 1 für Datenübertragung lange Strecke |
+| B | Inverting Receiver Input and Inverting Driver Output | Pol 2 für Datenübertragung lange Strecke | 
+
+
+Testaufbau:
+
+
+Um Platz zu sparen kann die auf den Modulen verwendeten Klemmen aufgelötet werden. Die Beschaltung erfolgt dann rein über die Stiftleisten. 
+
+
+
 ## Kabelquerschnitte
 Relevant bezüglich Spannungsabfall (Länge des Kabels) und thermischer Entwicklung (Querschnitt). Berechnungstools:
 * [WLED-Calculator](https://wled-calculator.github.io): berechnet auf Basis Chip und Zahl LEDs und Kabellänge
