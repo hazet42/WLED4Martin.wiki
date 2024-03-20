@@ -14,10 +14,7 @@
 | Mon6 | Bananenstecker  | 10 | Ordered | [Amazon](https://www.amazon.de/Bananenstecker-Bananenschraubkopf-vernickelt-Kunststoff-Laternenstecker/dp/B083FGD5NW/) |
 | Mon7 | Wago Klemmen 3-teilig | 50 | open | [Amazon](https://www.amazon.de/Wago-Verbindungsklemme-221-413-50-Stück/dp/B00JB3U9CG/) |
 | Mon8 | Schrumpfschlauch für RS485 Modul | 1 | open | [Amazon](https://www.amazon.de/Schrumpfschlauch-mit-Kleber-schwarz-Meter/dp/B07WH7MQLF/) |
-
-
-
-
+| NT1 | Netzteil 24V, 150 W | 2 | open | [Conrad](https://www.conrad.de/de/p/mean-well-hdr-150-24-hutschienen-netzteil-din-rail-24-v-dc-150-w-anzahl-ausgaenge-1-x-inhalt-1-st-2113576.html?hk=SEM&WT.mc_id=google_pla&gad_source=1&gclid=EAIaIQobChMIwsLU-KODhQMVf5KDBx2K8wmEEAQYAyABEgI8RfD_BwE) |
 
 
 Disclaimer: I am in no way connected to Amazon - these links are exemplary only. Please feel free to order somewhere else.
