@@ -47,9 +47,16 @@ Für die Absicherung der thermischen Belastung sehen wir separate Schmelzsicheru
 
 
 ### Netzteile
+Da wir die Helligkeit der LEDs über die Datenleitung und den WS28xx Chip steuern, brauchen wir nicht notwendigerweise ein dimmbares Netzteil.
+
+Eine Auswahl dafür wäre:
+
 * [200 W Netzteil (Reichelt)](https://www.reichelt.de/led-netzteil-199-2-w-24-v-dc-8-3-a-t-v-geprueft-ip67-glp-gpv-200-24-p247129.html?&trstct=pos_11&nbc=1), ca. 60 Eur.
 * [250 W Trafo (Reichelt)](https://www.reichelt.de/led-trafo-250-w-24-v-10-4-a-slt250-24vlg-e-p349647.html?&trstct=pol_9&nbc=1), ca. 63 Eur
 * [MW HLG-320H-24B LED-Trafo, 320 W, 24 V DC](https://www.reichelt.de/led-trafo-320-w-24-v-dc-1330-ma-mw-hlg-320h-24b-p124077.html?&trstct=pol_0&nbc=1), ca. 85 Eur.
+* [Mean Well HLG-240H-24B LED-Treiber, LED-Trafo Konstantspannung, Konstantstrom 240 W 10 A 12 - 24 V/DC dimmbar](https://www.conrad.de/de/p/mean-well-hlg-240h-24b-led-treiber-led-trafo-konstantspannung-konstantstrom-240-w-10-a-12-24-v-dc-dimmbar-pfc-scha-1297420.html) - Conrad, ca. 66 Our
+* 
+
 
 
 
